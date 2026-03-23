@@ -1,0 +1,22 @@
+{
+  "name": "p1-moonpay-defi-agent",
+  "version": "1.0.0",
+  "description": "Astera — autonomous multi-skill DeFi agent powered by MoonPay CLI. 14 tools across 5 skill categories: portfolio analysis, token research, swaps & bridges, Polymarket prediction markets, and session export.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "demo": "tsx src/demo.ts",
+    "astera": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "openai": "^6.32.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
